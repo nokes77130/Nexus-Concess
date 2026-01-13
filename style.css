@@ -1,0 +1,137 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0b0c2a; /* bleu minuit */
+  color: white;             /* texte en blanc pour contraster */
+}
+
+
+header {
+  background: #111;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.banner {
+  background: url("images/banner.jpg") center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  justify-content: center;  /* centre horizontalement */
+  align-items: center;      /* centre verticalement */
+  text-align: center;       /* texte centré */
+  color: white;
+  position: relative;
+  padding: 0 30px;          /* optionnel, pour le bord */
+}
+
+.banner-content {
+  position: relative;
+  max-width: 600px;
+}
+
+
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+.banner-content {
+  position: relative;
+  max-width: 500px;
+}
+
+.banner-content h2 {
+  font-size: 48px;
+}
+
+.banner-content p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #007bff;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.featured {
+  padding: 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #c0392b; /* rouge */
+  color: black;               /* texte en noir */
+  padding: 15px;
+  border-radius: 8px;
+  width: 250px;
+  text-align: center;         /* pour que le texte soit centré */
+}
+
+
+.card img {
+  width: 100%;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  transition: 0.3s;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+.featured h2 {
+  text-align: center;
+  margin-bottom: 30px; /* un petit espace entre le titre et les cartes */
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center; /* CENTRE les cartes */
+}
+
+.contact-info {
+  text-align: center;   /* centre le texte */
+  font-weight: bold;    /* rend le texte en gras */
+  font-size: 18px;      /* un peu plus grand pour la lisibilité */
+  margin-bottom: 10px;  /* espace entre email et téléphone */
+}
+
+.rachat {
+  background-color: #1a1c4d; /* bleu nuit légèrement différent */
+  color: white;
+  padding: 60px 30px;
+  text-align: center;
+  margin-top: 40px;
+  border-radius: 8px;
+}
